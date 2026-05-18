@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annual Sports Day </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🏆 Annual Sports Day 2026</h1>
+        <p>A JavaScript Callback-Driven Event Simulation</p>
+    </header>
+
+    <main class="container">
+        <!-- Dashboard Configuration -->
+        <section class="dashboard">
+            <div class="card event-display">
+                <h2 id="event-title">Event Status: Waiting</h2>
+                <div id="event-visual" class="image-container">
+                    <img id="event-img" src="./images/stadium.jpg" alt="Sports Stadium">
+                </div>
+                <button id="start-btn" onclick="startSportsDay()">🚀 Launch Opening Ceremony</button>
+            </div>
+
+            <!-- Live Score Board -->
+            <div class="card scoreboard">
+                <h2>📊 Current Standings</h2>
+                <div class="score-grid">
+                    <div class="score-box red">
+                        <h3>🔴 Red Team</h3>
+                        <p id="score-red">0</p>
+                    </div>
+                    <div class="score-box blue">
+                        <h3>🔵 Blue Team</h3>
+                        <p id="score-blue">0</p>
+                    </div>
+                    <div class="score-box green">
+                        <h3>🟢 Green Team</h3>
+                        <p id="score-green">0</p>
+                    </div>
+                    <div class="score-box yellow">
+                        <h3>🟡 Yellow Team</h3>
+                        <p id="score-yellow">0</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Live Ticker Console Logs -->
+        <section class="console-card">
+            <h2>📜 Real-time Event Ledger</h2>
+            <div id="log-console" class="console-box">
+                <div class="log-line system">[System]: System primed. Awaiting Opening Ceremony initialization...</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Deployed for Project Evaluation &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
